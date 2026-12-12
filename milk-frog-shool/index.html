@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>柳州奶蛙中学</title>
+<meta name="description" content="奶蛙正在护送您前往柳州奶蛙中学。">
+<meta property="og:title" content="柳州奶蛙中学">
+<meta property="og:description" content="奶蛙正在护送您前往柳州奶蛙中学。">
+<meta property="og:image" content="./assets/emblem.png">
+<link rel="icon" href="./assets/emblem.png">
+<link rel="preload" as="image" href="./assets/emblem.png">
+<link rel="preload" as="image" href="./assets/naiwa.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div class="nw-bg" id="nw-bg" aria-hidden="true"></div>
+
+<main class="nw-stage">
+
+  <div class="nw-scene" aria-hidden="true">
+    <div class="nw-halo"></div>
+    <div class="nw-rays"></div>
+
+    <svg class="nw-ring" viewBox="0 0 400 400">
+      <defs>
+        <path id="nw-ring-path" d="M200,200 m-168,0 a168,168 0 1,1 336,0 a168,168 0 1,1 -336,0"/>
+      </defs>
+      <text><textPath href="#nw-ring-path">柳州铁一中学 · LIUZHOU TIEYI SENIOR HIGH SCHOOL · 1946 · 柳州奶蛙中学 · </textPath></text>
+    </svg>
+
+    <svg class="nw-progress" viewBox="0 0 400 400">
+      <circle class="nw-progress-track" cx="200" cy="200" r="182"/>
+      <circle class="nw-progress-bar" cx="200" cy="200" r="182" pathLength="100"/>
+    </svg>
+
+    <div class="nw-emblem">
+      <img src="./assets/emblem.png" alt="" width="640" height="640" decoding="async">
+    </div>
+
+    <div class="nw-naiwa">
+      <span class="nw-naiwa-shadow"></span>
+      <img src="./assets/naiwa.png" alt="" width="340" height="377" decoding="async">
+    </div>
+  </div>
+
+  <div class="nw-copy">
+    <p class="nw-eyebrow">SINCE 1946</p>
+    <h1 class="nw-title">柳州奶蛙中学</h1>
+    <p class="nw-status" id="status" aria-live="polite"></p>
+    <button class="nw-about-btn" id="aboutBtn" type="button" aria-haspopup="dialog" aria-controls="aboutDialog">关于</button>
+  </div>
+
+</main>
+
+<dialog class="nw-dialog" id="aboutDialog" aria-labelledby="aboutTitle">
+  <div class="nw-dialog-inner">
+    <button class="nw-dialog-close" id="aboutClose" type="button" aria-label="关闭">&times;</button>
+    <h2 class="nw-dialog-title" id="aboutTitle">关于</h2>
+    <div class="nw-dialog-text">
+      <p>本站与柳州铁一中学没有任何官方关联，不代表该校立场。</p>
+      <p>页面中的校名、校徽等元素仅用于个人娱乐和玩梗。</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="./js/config.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
